@@ -1,0 +1,15 @@
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\bin\Debug\net9.0\OutlookWorker.Infrastructure.deps.json
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\bin\Debug\net9.0\OutlookWorker.Infrastructure.dll
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\bin\Debug\net9.0\OutlookWorker.Infrastructure.pdb
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\bin\Debug\net9.0\OutlookWorker.Domain.dll
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\bin\Debug\net9.0\OutlookWorker.Domain.pdb
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.AssemblyInfo.cs
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookW.7B1CA285.Up2Date
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.dll
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\refint\OutlookWorker.Infrastructure.dll
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\OutlookWorker.Infrastructure.pdb
+C:\Users\khali\source\repos\OutlookWorker\OutlookWorker.Infrastructure\obj\Debug\net9.0\ref\OutlookWorker.Infrastructure.dll

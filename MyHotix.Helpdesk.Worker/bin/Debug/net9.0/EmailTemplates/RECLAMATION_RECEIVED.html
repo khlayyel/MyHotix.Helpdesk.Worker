@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Confirmation Réclamation</title>
+
+    <!-- only media queries here (required for responsiveness on mobile) -->
+    <style>
+        @media only screen and (max-width:600px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .content-td {
+                padding: 20px !important;
+            }
+
+            .header-td {
+                padding: 24px 16px !important;
+            }
+
+            .header-h1 {
+                font-size: 22px !important;
+            }
+
+            .subtitle {
+                font-size: 13px !important;
+            }
+
+            .badge {
+                padding: 8px 18px !important;
+                font-size: 13px !important;
+            }
+
+            .reclamation-value {
+                font-size: 28px !important;
+            }
+
+            .content-text {
+                font-size: 15px !important;
+                line-height: 1.6 !important;
+            }
+
+            .info-box-td {
+                padding: 14px !important;
+            }
+
+            .footer-td {
+                padding: 14px !important;
+                font-size: 12px !important;
+            }
+        }
+    </style>
+</head>
+
+<body
+    style="margin:0; padding:0; background-color:#f4f6f9; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;">
+
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+        style="background-color:#f4f6f9; padding:40px 0; width:100%;">
+        <tr>
+            <td align="center">
+
+                <!-- Outer container (keeps fixed width on desktop) -->
+                <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" class="container"
+                    style="width:600px; max-width:600px; background-color:#ffffff; border-radius:8px; overflow:hidden;">
+
+                    <!-- HEADER -->
+                    <tr>
+                        <td class="header-td" align="center"
+                            style="padding:35px 25px; background-color:#18a689; color:#ffffff; text-align:center;">
+                            <h1 class="header-h1" style="margin:0; font-size:26px; font-weight:600; line-height:1;">
+                                MyHotix Helpdesk
+                            </h1>
+                            <p class="subtitle"
+                                style="margin:8px 0 18px 0; font-size:14px; color:rgba(255,255,255,0.95);">
+                                Votre satisfaction est notre priorité
+                            </p>
+
+                            <!-- Badge (inline) -->
+                            <span class="badge"
+                                style="background:#ffffff; color:#18a689; padding:10px 24px; display:inline-block; border-radius:30px; font-size:14px; font-weight:700;">
+                                ☑️ Réclamation Enregistrée
+                            </span>
+                        </td>
+                    </tr>
+
+                    <!-- CONTENT -->
+                    <tr>
+                        <td class="content-td"
+                            style="padding:35px 30px; color:#676a6c; font-size:15px; line-height:1.7;">
+                            <p style="font-size:18px; margin:0 0 12px 0;" class="content-text">
+                                Bonjour {ContactName},
+                            </p>
+
+                            <p style="margin:0 0 20px 0; color:#676a6c; font-size:15px; line-height:1.8;"
+                                class="content-text">
+                                Nous vous remercions pour votre confiance. Votre réclamation a été
+                                <strong style="font-weight:700; color:#18a689;">enregistrée avec succès</strong>.
+                            </p>
+
+                            <!-- ID Box -->
+                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+                                style="margin:25px 0; background-color:#18a689; border-radius:6px;">
+                                <tr>
+                                    <td align="center" style="padding:18px; color:#ffffff;">
+                                        <div
+                                            style="font-size:12px; opacity:0.9; margin-bottom:6px; text-transform:uppercase; font-weight:600;">
+                                            Votre Numéro de Réclamation
+                                        </div>
+                                        <div class="reclamation-value"
+                                            style="font-size:26px; font-weight:700; letter-spacing:1px;">
+                                            #{ReclamationId}
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- INFO BOX -->
+                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+                                style="background-color:#f7f7f7; border-left:4px solid #18a689; border-radius:4px; padding:15px;">
+                                <tr>
+                                    <td class="info-box-td" style="padding:15px;">
+                                        <div
+                                            style="font-size:13px; font-weight:700; color:#18a689; text-transform:uppercase; padding-bottom:10px;">
+                                            Détails de votre réclamation
+                                        </div>
+
+                                        <div style="font-size:13px; padding-bottom:3px; font-weight:700; color:#555;">
+                                            Date de réception :
+                                        </div>
+                                        <div
+                                            style="font-size:14px; font-weight:700; color:#18a689; border-bottom:1px solid #e0e0e0; padding-bottom:12px;">
+                                            {ReclamationDate} à {ReclamationTime}
+                                        </div>
+
+                                        <div style="padding-top:12px; font-size:13px; font-weight:700; color:#555;">
+                                            Statut :
+                                        </div>
+                                        <div style="font-size:14px; font-weight:700; color:#18a689;">
+                                            En cours de traitement
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin-top:25px; color:#676a6c; font-size:15px;">
+                                Nous mettons tout en œuvre pour résoudre votre demande dans les plus brefs délais.
+                            </p>
+
+                            <p style="margin-top:22px; color:#676a6c; font-size:15px;">
+                                Cordialement,<br>
+                                <strong style="color:#18a689;">L'équipe MyHotix Helpdesk</strong>
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- FOOTER -->
+                    <tr>
+                        <td align="center" class="footer-td"
+                            style="background-color:#2f4050; padding:18px 25px; text-align:center;">
+                            <p style="color:#a7aaad; font-size:12px; margin:4px 0;">
+                                © {CurrentYear} MyHotix. Tous droits réservés.
+                            </p>
+                            <p style="color:#a7aaad; font-size:11px; margin:4px 0; opacity:0.9;">
+                                Cet email est automatique, merci de ne pas y répondre.<br>
+                                Contact :
+                                <a href="mailto:support@hotixsoft.com"
+                                    style="color:#18a689; text-decoration:none;">support@hotixsoft.com</a>
+                            </p>
+                        </td>
+                    </tr>
+
+                </table>
+                <!-- end main container -->
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
